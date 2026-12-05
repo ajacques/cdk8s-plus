@@ -38,7 +38,7 @@
     },
     {
       "name": "commit-and-tag-version",
-      "version": "^12",
+      "version": "^13",
       "type": "build"
     },
     {
@@ -114,11 +114,6 @@
     {
       "name": "minimatch",
       "type": "bundled"
-    },
-    {
-      "name": "**/downlevel-dts/**/typescript",
-      "version": "~5.2.2",
-      "type": "override"
     },
     {
       "name": "cdk8s",

@@ -48,15 +48,15 @@
     "organization": false
   },
   "devDependencies": {
-    "@cdk8s/projen-common": "^0.1.8",
+    "@cdk8s/projen-common": "^0.1.35",
     "@stylistic/eslint-plugin": "^2",
     "@types/jest": "^27",
     "@types/node": "^18",
     "@typescript-eslint/eslint-plugin": "^8",
     "@typescript-eslint/parser": "^8",
-    "cdk8s": "2.70.84",
-    "cdk8s-cli": "^2.207.41",
-    "commit-and-tag-version": "^12",
+    "cdk8s": "2.70.109",
+    "cdk8s-cli": "^2.207.63",
+    "commit-and-tag-version": "^13",
     "constructs": "10.3.0",
     "eslint": "^9",
     "eslint-import-resolver-typescript": "^2.7.1",
@@ -64,11 +64,11 @@
     "jest": "^27",
     "jest-junit": "^17",
     "jsii": "~5.9.0",
-    "jsii-diff": "^1.139.0",
+    "jsii-diff": "^1.141.0",
     "jsii-docgen": "^10.5.0",
-    "jsii-pacmak": "^1.139.0",
+    "jsii-pacmak": "^1.141.0",
     "jsii-rosetta": "~5.9.0",
-    "projen": "^0.101.17",
+    "projen": "^0.104.0",
     "snake-case": "^3.0.4",
     "ts-jest": "^27",
     "ts-node": "^10",
@@ -84,9 +84,6 @@
   "bundledDependencies": [
     "minimatch"
   ],
-  "resolutions": {
-    "**/downlevel-dts/**/typescript": "~5.2.2"
-  },
   "keywords": [
     "cdk",
     "configuration",
